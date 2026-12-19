@@ -1,0 +1,8 @@
+node_modules/
+target/
+.env*
+*.key
+*.pem
+*-keypair.json
+.local/
+.vercel/

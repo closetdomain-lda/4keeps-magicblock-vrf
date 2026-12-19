@@ -1,0 +1,850 @@
+{
+  "designs": [
+    {
+      "number": 1,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 2,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 3,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 4,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 5,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 6,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 7,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 8,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 9,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 10,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 11,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 12,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 13,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 14,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 15,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 16,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 17,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 18,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 19,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 20,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 21,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 22,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 23,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 24,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 25,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 26,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 27,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 28,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 29,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 30,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 31,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 32,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 33,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 34,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 35,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 36,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 37,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 38,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 39,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 40,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 41,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 42,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 43,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 44,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 45,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 46,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 47,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 48,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 49,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 50,
+      "rarity": "common",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 51,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 52,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 53,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 54,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 55,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 56,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 57,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 58,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 59,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 60,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 61,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 62,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 63,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 64,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 65,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 66,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 67,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 68,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 69,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 70,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 71,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 72,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 73,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 74,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 75,
+      "rarity": "uncommon",
+      "wear": {
+        "min": 0,
+        "max": 9999
+      }
+    },
+    {
+      "number": 76,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 77,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 78,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 79,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 80,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 81,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 82,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 83,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 84,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 85,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 86,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 87,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 88,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 89,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 90,
+      "rarity": "rare",
+      "wear": {
+        "min": 0,
+        "max": 8000
+      }
+    },
+    {
+      "number": 91,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 92,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 93,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 94,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 95,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 96,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 97,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 98,
+      "rarity": "epic",
+      "wear": {
+        "min": 0,
+        "max": 6000
+      }
+    },
+    {
+      "number": 99,
+      "rarity": "legendary",
+      "wear": {
+        "min": 0,
+        "max": 4499
+      }
+    },
+    {
+      "number": 100,
+      "rarity": "legendary",
+      "wear": {
+        "min": 0,
+        "max": 4499
+      }
+    }
+  ],
+  "rarities": [
+    "common",
+    "uncommon",
+    "rare",
+    "epic",
+    "legendary"
+  ],
+  "odds": {
+    "common": 6900,
+    "uncommon": 2300,
+    "rare": 650,
+    "epic": 130,
+    "legendary": 20
+  },
+  "tiers": [
+    {
+      "id": "mint",
+      "name": "Mint",
+      "from": 0,
+      "weight": 3
+    },
+    {
+      "id": "near_mint",
+      "name": "Near Mint",
+      "from": 700,
+      "weight": 24
+    },
+    {
+      "id": "played",
+      "name": "Played",
+      "from": 1500,
+      "weight": 33
+    },
+    {
+      "id": "well_played",
+      "name": "Well Played",
+      "from": 3800,
+      "weight": 24
+    },
+    {
+      "id": "battered",
+      "name": "Battered",
+      "from": 4500,
+      "weight": 16
+    }
+  ]
+}

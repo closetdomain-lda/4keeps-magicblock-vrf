@@ -1,0 +1,77 @@
+{
+  "verifiedSlot": 534897451,
+  "receiptData": "TmZn79UJ6saUk+KWS4Mo6HjoiCawrI4sQa++ZWwwC0uzUcnreMXDoQEGsqgZ4VW6Yygd9FYOgRjXj347EagQz95G2m6EHCW+hQ==",
+  "program": {
+    "program": "4VjNQeAYmsm8b3GpAuGP9AquhGc9sBCDuamoukvXsS1w",
+    "pd": "8Pz89M3NKiMGWV3JYJoxiE6AsGGjULqrXKmq5EsKma7h",
+    "slot": 534896730,
+    "bytes": 142136,
+    "sha256": "5b70bc9ab0cb7dc8a0dfe84c73b38f4fac03f0c45c181e29ae6ff4d81b6ab7d3"
+  },
+  "proof": {
+    "genesis": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG",
+    "slot": 534896911,
+    "player": "Azz8Wzg4xmo8AwBpG9pxNYhYreY5fqbRFiiomVcMXUzU",
+    "program": "4VjNQeAYmsm8b3GpAuGP9AquhGc9sBCDuamoukvXsS1w",
+    "pda": "8VEboosnhZn35cpcYmeon3xSEMBvbJPpRjcNyPLrVQ9N",
+    "programLive": true,
+    "lamports": 98977425,
+    "rentProgramData": 366445675,
+    "size": 142136,
+    "oracle": "Vrf1RNUjXmQGjmQrQLvJHs9SNkvDJEsRVFPkfSQUwGz",
+    "queue": "Cuj97ggrhhidhbu39TijNVqE74xvKJ69gDervRUXAxGh",
+    "receipt": "finalized",
+    "cards": [
+      {
+        "number": 35,
+        "rarity": "common",
+        "wear": 3736,
+        "pattern": 351
+      },
+      {
+        "number": 75,
+        "rarity": "uncommon",
+        "wear": 4367,
+        "pattern": 678
+      },
+      {
+        "number": 34,
+        "rarity": "common",
+        "wear": 4054,
+        "pattern": 776
+      },
+      {
+        "number": 32,
+        "rarity": "common",
+        "wear": 4315,
+        "pattern": 290
+      },
+      {
+        "number": 11,
+        "rarity": "common",
+        "wear": 1244,
+        "pattern": 256
+      }
+    ],
+    "trace": {
+      "partial": false,
+      "callback": {
+        "signature": "phnztNrZsM2yq5kxva8DgUGyzAB7Jx64h4xAK7potXvvS9M9VoKJ3nQjrSAqAYfRj8hVDJYq1yZ97bX3npX2ddj",
+        "slot": 534896873,
+        "explorer": "https://explorer.solana.com/tx/phnztNrZsM2yq5kxva8DgUGyzAB7Jx64h4xAK7potXvvS9M9VoKJ3nQjrSAqAYfRj8hVDJYq1yZ97bX3npX2ddj?cluster=devnet"
+      },
+      "request": {
+        "signature": "3jaAx3d8mtrU93GJpwGEDQCvHJb83ddmNKN4eKrHo8AFk41jPPk8SyYF464WnBmmVCBqxZumwaV92rNgnPHmhRtT",
+        "slot": 534896870,
+        "explorer": "https://explorer.solana.com/tx/3jaAx3d8mtrU93GJpwGEDQCvHJb83ddmNKN4eKrHo8AFk41jPPk8SyYF464WnBmmVCBqxZumwaV92rNgnPHmhRtT?cluster=devnet"
+      }
+    }
+  },
+  "fee": 5000,
+  "computeUnits": 22919,
+  "balanceDelta": 1022575,
+  "catalog": "7081cd9ed582e386ec36c34c53cbb8b906d491baea76e777a138ca74e131dc21",
+  "distribution": "9789772aa760fe1538bc9142874ebd298ba8bddea2d6a186eb38716b2a7e080c",
+  "output": "5a35ba0fab785655fc9839a643a56279ffadd5ec325c61ea242b64f7a7de09aa",
+  "html": "6c9ffa668494ce9fcc928e60c30604482afdbf05aeb76abaffbf5cc296c8896c"
+}
